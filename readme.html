@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My GitHub README</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.8.1/github-markdown.min.css">
+
+<style>
+  body {
+    margin: 0;
+    background: #0d1117;
+  }
+
+  .markdown-body {
+    box-sizing: border-box;
+    min-width: 200px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px;
+    color-scheme: dark;
+  }
+
+  img {
+    max-width: 100%;
+  }
+</style>
+</head>
+
+<body>
+  <article id="readme" class="markdown-body">
+    Loading your README, cunt…
+  </article>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+
+  <script>
+    // CHANGE THIS FUCKING LINE
+    const README_URL =
+      "https://raw.githubusercontent.com/ohnahmate/Dokr/main/README.md";
+
+    fetch(README_URL)
+      .then(response => {
+        if (!response.ok) {
+          throw new Error("Couldn't fetch README: " + response.status);
+        }
+        return response.text();
+      })
+      .then(markdown => {
+        document.getElementById("readme").innerHTML = marked.parse(markdown);
+      })
+      .catch(error => {
+        document.getElementById("readme").textContent = error.message;
+      });
+  </script>
+</body>
+</html>
