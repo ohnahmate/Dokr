@@ -1,7 +1,7 @@
 # Dokr
 MacOS Dock Utility that can change various hidden settings in the dock and normal ones.
 
-# [Releases](https://github.com/ohnahmate/Dokr/releases)
+### [Releases](https://github.com/ohnahmate/Dokr/releases)
 
 <img alt="Screenshot 2026-11-30 at 04.47.45.png" data-hpc="true" containertiming="hpc" src="https://github.com/ohnahmate/Dokr/blob/main/Dokr%20Screenshots/Screenshot%202026-11-30%20at%2004.47.45.png?raw=true" style="max-width: 100%;">
 
