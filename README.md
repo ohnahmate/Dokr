@@ -16,8 +16,8 @@ with a leading space then drop the app into the terminal window (zsh)
 If you get the “cannot verify developer” stuff, then, you can just right-click the app → Open → Open then run the command again.
 
 # Info
-This app was built for Apple Silicon devices
-Tested on MacOS27.2
+This app was built for Apple Silicon devices 
+Tested on MacOS27.2 
 Built on XCode27.2
 
 # Warnings
