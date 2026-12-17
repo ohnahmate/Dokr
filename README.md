@@ -26,3 +26,10 @@ Built on XCode27.2
 
 The app will probably not open on Intel Silicon devices                                                                                         
 The app does not have auto updating yet
+
+# Alternative Download method(s)
+
+## Terminal:
+```terminal
+curl https://raw.githubusercontent.com/ohnahmate/Dokr/main/install.sh | sh
+```
